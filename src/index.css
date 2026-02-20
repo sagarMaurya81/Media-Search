@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+#bottom{
+    background-color: linear-gradient(transparent,black) ;
+}
+*{
+    font-family: Arial, Helvetica, sans-serif;
+}
+:root{
+    --c1:rgb(9, 99, 126);
+    --c2:rgb(8, 131, 149);
+    --c3:rgb(122, 178, 178);
+    --c4:rgb(235, 244, 246);
+}
