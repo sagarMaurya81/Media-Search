@@ -1,16 +1,118 @@
-# React + Vite
+# Media Search
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A media search application that allows users to search and discover images, videos, and other media content through a fast and responsive interface.
 
-Currently, two official plugins are available:
+## 🚀 Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- Search media content instantly
+- Responsive user interface
+- Fast API integration
+- Pagination support
+- Error handling
+- Mobile-friendly design
 
-## React Compiler
+## 🛠️ Tech Stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+### Frontend
+- HTML5
+- CSS3
+- JavaScript
 
-## Expanding the ESLint configuration
+### Backend
+- Node.js
+- Express.js
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### APIs
+- Media Search API
+
+## 📂 Project Structure
+
+```bash
+Media-Search/
+├── public/
+├── src/
+├── routes/
+├── controllers/
+├── services/
+├── package.json
+└── README.md
+```
+
+## ⚙️ Installation
+
+Clone the repository:
+
+```bash
+git clone https://github.com/sagarMaurya81/Media-Search.git
+cd Media-Search
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+## 🔑 Environment Variables
+
+Create a `.env` file:
+
+```env
+PORT=5000
+API_KEY=your_api_key
+```
+
+## ▶️ Run Locally
+
+Development:
+
+```bash
+npm run dev
+```
+
+Production:
+
+```bash
+npm start
+```
+
+Application runs on:
+
+```text
+http://localhost:5000
+```
+
+## 📡 API Endpoints
+
+### Search Media
+
+```http
+GET /api/search?q=keyword
+```
+
+Response:
+
+```json
+{
+  "success": true,
+  "results": []
+}
+```
+
+
+## 🚀 Deployment
+
+Deploy on:
+
+- Vercel
+- Render
+- Railway
+- AWS
+
+
+
+## 👨‍💻 Sagar
+
+**Sagar Maurya**
+
+GitHub: https://github.com/sagarMaurya81
